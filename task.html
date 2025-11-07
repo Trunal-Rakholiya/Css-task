@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color: purple;
+            border: 3px solid green;
+            top: 40px;
+            width: 100%;
+            height: 100px;
+            position: static;
+            opacity: 0.5;
+        }
+        .right{
+            background-color: green;
+            border: 3px solid green;
+            position: fixed;
+            top: 80px;
+            width: 200px;
+            left: 50px;
+            height: 100px;
+            opacity: 0.4;
+        }
+        .left{
+            background-color: brown;
+            border: 3px solid green;
+            position: absolute;
+            top: 40px;
+            width: 200px;
+            height: 100px;
+            opacity: 0.5;
+            right: 0px;
+        }
+        .relative{
+            background-color: blue;
+            border: 3px solid green;
+            top: 150px;
+            left: 350px;
+            position: relative;
+            opacity: 0.5;
+        }
+        h1{
+            display: block;
+            font-size: 2em;
+            font-weight: bold;
+        }
+        .botom{
+            background-color: blue;
+            border: 3px solid green;
+            position: relative;
+            top: 20px;
+            width: 200px;
+            left: 50px;
+            height: 100px;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">This 1st div element has position: static; top: 40px; left: 0; width: 100%; height: 100px; border: 3px solid #73AD21</div>
+    <div class="right">This 4thdiv element has position: fix; top: 120px; left: 50px; width: 200px; height: 100px; border: 3px solid #73AD21;</div>
+    <div class="left">This 3rddiv element has position: absolute; top: 80px; right: 0; width: 200px; height: 100px; border: 3px solid #73AD21;</div>
+    <p class="relative">This P element has position: relative; border: 3px solid #73AD21; top:150px; left: 350px; written before pre tag</p>
+        <pre>An element with position: absolute; is positioned
+        relative to the nearest
+        positioned ancestor 
+        (instead of positioned relative to the viewport, like fixed).
+        many
+        line
+        Left to sea effect of all this div's effect on web page. scroll slowly and
+        observe
+        the 
+        effect
+        and
+        note
+        down
+        the
+        effect.
+        keep 
+        smilling
+    <h1>Position is always matter</h1>
+        in
+        your
+        project
+        work
+    </pre>
+    <div class="botom">This 2nddiv element has position: relative; written after pre tag but before 3rd and 4th div</div>
+</body>
+</html>
